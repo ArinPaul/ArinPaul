@@ -108,25 +108,37 @@ class ArinPaul:
 <tr>
 <td width="33%" valign="top">
 
-### 🎥 Multi-Modal Compliance Engine
-<sub>`LangGraph` `Azure Video Indexer` `GPT-4o` `Azure AI Search` `LangSmith`</sub>
+### 🧭 [Nexus](https://github.com/ArinPaul/Nexus)
+<sub>`Python` `gRPC` `BM25` `MiniLM` `FAISS`</sub>
 
-Ingests streaming video, extracts OCR + timestamped transcripts, and audits events against **1,200+ regulatory clauses** via RAG.
+Distributed search engine that combines keyword and semantic ranking across replicated shards. On **300 held-out SciFact queries**, hybrid search improved nDCG@10 from **0.662 to 0.711** over BM25 alone.
 
-**94%** precision · **−38%** audit latency
+[Try the search demo](https://arinpaul56-nexus-search.static.hf.space/#search)
+
+</td>
+<td width="33%" valign="top">
+
+### 📚 [Veritas](https://github.com/ArinPaul/Veritas)
+<sub>`MiniLM` `DeBERTa` `FastAPI` `MLflow`</sub>
+
+Checks scientific claims against **5,183 abstracts**. Shows which sentences support or contradict each claim, reports confidence scores, and flags uncertain cases for human review.
+
+[Explore nine examples](https://arinpaul.github.io/Veritas/)
 
 </td>
 <td width="33%" valign="top">
 
-### 🔎 Distributed Search & Summarization
-<sub>`C++` `gRPC` `BM25` `FastAPI` `LLMs`</sub>
+### 📈 [CausalIQ](https://github.com/ArinPaul/CausalIQ)
+<sub>`Python` `PostgreSQL` `FastAPI` `Causal Forests`</sub>
 
-4-node search engine over **50GB** of docs, async LLM summaries with semantic caching, Trie autocomplete over 500K tokens.
+Turns A/B test results into targeting decisions. With a budget to email **20% of customers**, the retail case study found no clear advantage for personalized targeting over random selection.
 
-**NDCG@10 0.87** · p95 **≤45ms** · TTFT **≤400ms**
+[Explore the case study](https://arinpaul.github.io/CausalIQ/#value)
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td colspan="3" valign="top">
 
 ### 🛡️ [TrojanPulse](https://github.com/riajha-usc/TrojanPulse)
 <sub>`React` `TypeScript` `Leaflet` `FastAPI` `WebSockets` `OSMnx` `scikit-learn` `Whisper`</sub>
